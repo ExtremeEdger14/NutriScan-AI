@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NutriScan AI",
+  "description": "An app to scan food ingredient lists and get a personalized health analysis based on your dietary profile. Simply input your health data, scan a product's ingredients, and receive an instant verdict on whether it's good for you.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
